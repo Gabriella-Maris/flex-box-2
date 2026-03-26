@@ -69,3 +69,48 @@ h1 {
     flex-direction: row;
     justify-content: space-evenly;
 }
+
+.container-exercicioB{
+    display: flex;
+    flex-direction: column;
+    background-color: #d0d3d4;
+    margin-bottom: 15px;
+}
+
+.container-exercicioB .box1{
+    order: 4;
+}
+
+.container-exercicioB .box2{
+    order: 3;
+}
+
+.container-exercicioB .box3{
+    order: 2;
+}
+
+.container-exercicioB .box3{
+    order: 1;
+}
+
+.desafio{
+    display: flex;
+    flex-direction: row;
+    background-color: #d0d3d4;
+}
+
+.desafio .box1{
+    order: 4;
+}
+
+.desafio .box2{
+    order: 3;
+}
+
+.desafio .box3{
+    order: 2;
+}
+
+.desafio .box3{
+    order: 1;
+}
